@@ -1,0 +1,14 @@
+#	$NetBSD: files.nvmm,v 1.4 2026/12/06 12:06:12 skrll Exp $
+
+defpseudodev nvmm
+
+file	dev/nvmm/nvmm.c				nvmm
+
+ifdef amd64
+file	dev/nvmm/x86/nvmm_x86.c			nvmm
+file	dev/nvmm/x86/nvmm_x86_svm.c		nvmm
+file	dev/nvmm/x86/nvmm_x86_svmfunc.S		nvmm
+file	dev/nvmm/x86/nvmm_x86_vmx.c		nvmm
+file	dev/nvmm/x86/nvmm_x86_vmxfunc.S		nvmm
+endif
+

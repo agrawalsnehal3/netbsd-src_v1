@@ -1,0 +1,6 @@
+.PATH.S: ${.PARSEDIR}
+
+POLY1305_SRCS = poly1305-sparcv9.S
+POLY1305CPPFLAGS+=-DPOLY1305_ASM
+
+.include "../../poly1305.inc"

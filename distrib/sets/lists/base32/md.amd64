@@ -1,0 +1,9 @@
+# $NetBSD: md.amd64,v 1.17 2026/11/07 16:14:32 wiz Exp $
+#
+./libexec/ld.elf_so-i386			base-sys-shlib		compat,pic
+./usr/lib/i386/libi386.so.2			base-compat-shlib	compat
+./usr/lib/i386/libi386.so.2			base-compat-shlib	compat,pic
+./usr/lib/i386/libi386.so.2.0			base-compat-shlib	compat
+./usr/lib/i386/libi386.so.2.0			base-compat-shlib	compat,pic
+./usr/lib/i386/openssl/engines/padlock.so	base-crypto-usr		compat,pic
+./usr/libexec/ld.elf_so-i386			base-sys-shlib		compat,pic
